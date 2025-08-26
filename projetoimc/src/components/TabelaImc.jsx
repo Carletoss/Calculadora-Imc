@@ -1,3 +1,4 @@
+
 const Tabela =(resultado)=>{
     if(resultado < 18){
         return (

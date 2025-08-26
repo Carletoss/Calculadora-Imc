@@ -4,7 +4,7 @@ import { useEffect,useState } from "react"
 import "./css/header.css"
 import "./css/global.css"
 import "./css/estilo.css"
-
+import "./css/resultado.css"
 function App() {
  
   //HOOK- useState = Manipula o estado da variável
