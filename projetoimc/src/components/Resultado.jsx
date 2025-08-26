@@ -1,6 +1,7 @@
 import Tabela from "./TabelaImc"
 import "../css/header.css"
 import "../css/global.css"
+import "../css/estilo.css"
 
 function Resultado({resultado}){
     return (

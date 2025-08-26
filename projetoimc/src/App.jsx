@@ -3,6 +3,7 @@ import Resultado from "./components/Resultado"
 import { useEffect,useState } from "react"
 import "./css/header.css"
 import "./css/global.css"
+import "./css/estilo.css"
 
 function App() {
  

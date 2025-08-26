@@ -1,5 +1,6 @@
 import "../css/header.css"
 import "../css/global.css"
+import "../css/estilo.css"
 function Header(){
     return(
     <div className="header">
